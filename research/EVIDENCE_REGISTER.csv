@@ -1,0 +1,7 @@
+experiment_id,artifact_description,verification_status,publication_status
+G3-G5,Native classification experiment logs,pending_original_artifact_audit,withheld
+MATH-V2,Symbolic math benchmark logs,pending_original_artifact_audit,withheld
+E12,Family isolation and leakage analysis,pending_original_artifact_audit,withheld
+B5-D1,Input lock and split integrity,pending_original_artifact_audit,withheld
+B5-D21,Semantic corpus pilot acceptance,pending_original_artifact_audit,withheld
+B5-D22,Semantic graph revision,pending_completion_evidence,withheld
