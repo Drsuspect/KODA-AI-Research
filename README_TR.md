@@ -1,0 +1,16 @@
+# KODA AI CORE — MARİA
+
+**Örüntü Tanımanın Ötesinde — Anlamsal Zekâya Doğru**
+
+Türkçe odaklı native yapay zekâ, nöro-sembolik muhakeme ve kaynak verimli zekâ araştırmaları.
+
+**Araştırmacı:** Murat Güney · Bağımsız Araştırmacı, Türkiye  
+**ORCID:** [0009-0008-1776-8581](https://orcid.org/0009-0008-1776-8581)
+
+Araştırma; Türkçe tokenizer ve encoder, öğrenilebilir niyet/işlem yönlendirme, kesin matematiksel hesaplama, bağımsız doğrulama, bilgi erişimi ve semantik grafikler üzerine odaklanır. Amaç yüzeysel sözcük eşleşmelerinin ötesinde genelleme kabiliyetini ölçmektir.
+
+Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ başarısı veya hakemli yayın iddiası bulunmaz.
+
+[Manifesto](RESEARCH_MANIFESTO.md) · [Mimari](ARCHITECTURE.md) · [Metodoloji](METHODOLOGY.md) · [Sınırlamalar](LIMITATIONS.md) · [Yol haritası](ROADMAP.md)
+
+R01 teknik raporu henüz yayımlanmamıştır. Özel kaynak kodu, ağırlıklar ve eğitim verileri bu depoda paylaşılmaz.
