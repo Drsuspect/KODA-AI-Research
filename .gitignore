@@ -1,0 +1,23 @@
+# Prevent accidental local research artifact inclusion
+.env
+.env.*
+*.pem
+*.key
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.ckpt
+*.onnx
+*.sqlite*
+*.db
+*.jsonl
+*.parquet
+*.zip
+*.log
+data/
+datasets/
+weights/
+checkpoints/
+private/
+__pycache__/
