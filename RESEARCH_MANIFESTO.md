@@ -1,15 +1,21 @@
-# Research manifesto — draft for review
+# Research manifesto — R001 public-facing summary
 
-This is a proposed public-facing research statement, not a reproduction of the internal training manifesto.
+Based on the internal KODA AI CORE Research Manifesto R001. This is a condensed documentation version, not the full internal record.
 
-1. Treat Turkish as a primary research language, including morphology and semantic relations.
-2. Evaluate learned components against simple lexical and rule-based baselines.
-3. Prefer exact symbolic computation where the problem admits it.
-4. Distinguish insufficient evidence from incorrect reasoning; measure abstention explicitly.
-5. Protect experimental controls, preserve historical artifacts and require explicit training authorization.
-6. Report negative results and resource constraints alongside successes.
-7. Separate research prototypes from production approval.
-8. Pursue local inference efficiency and assess external dependencies transparently.
+## Mission
+Develop an independent, Turkish-first, resource-efficient and auditable AI core. Prioritize evidence over speculation, generalization over superficial benchmark success, and efficiency over unnecessary scale.
 
-## Scientific ambition
-Investigate whether compact learned representations and explicit symbolic structures can complement each other. Semantic intelligence is a research objective, not an established outcome.
+## Principles
+- Preserve negative results and historical artifacts.
+- Verify existing results before repeating experiments or starting new training.
+- Separate learned language interpretation from deterministic computation and evidence-based retrieval.
+- Audit lexical shortcuts, metadata leakage, family overlap and label conflicts.
+- Require explicit authorization for training, evaluation and production acceptance.
+
+## Research gates
+READ_ONLY → DATA_AUDIT → SPLIT_PLANNING_ONLY → NO_OPTIMIZER_STEPS → TRAINING_AUTHORIZED → EVALUATION_AUTHORIZED → PRODUCTION_APPROVED
+
+These are distinct authorization scopes, not automatic transitions. Protected controls remain isolated. Documentation changes grant no training or deployment permission.
+
+## Scope
+KODA Core is a neuro-symbolic research programme, not a claim of a general-purpose LLM or demonstrated general intelligence.
