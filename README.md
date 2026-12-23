@@ -1,2 +1,35 @@
-# KODA-AI-Research
-Turkish-oriented native AI and neuro-symbolic reasoning research.
+# KODA AI CORE — MARİA
+
+**Beyond Pattern Recognition — Towards Semantic Intelligence**
+
+Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient intelligence research.
+
+**Researcher:** Murat Güney · Independent Researcher, Türkiye  
+**ORCID:** [0009-0008-1776-8581](https://orcid.org/0009-0008-1776-8581)  
+**Status:** Experimental research · December 2026
+
+[ Türkçe ](README_TR.md)
+
+## Research questions
+- Can compact learned representations support Turkish intent and operation recognition?
+- Can deterministic symbolic computation and independent verification complement learned routing?
+- Can semantic graph supervision improve generalization beyond lexical shortcuts?
+- How do accuracy, abstention, latency and resource use trade off on constrained hardware?
+
+## Research scope
+The programme investigates Turkish tokenization and encoding, learned routing, exact mathematical computation, knowledge retrieval and semantic graph reasoning. These are research directions, not claims of a fully integrated or production-ready general intelligence system.
+
+## Documentation
+- [Research manifesto](RESEARCH_MANIFESTO.md)
+- [Architecture](ARCHITECTURE.md)
+- [Methodology](METHODOLOGY.md)
+- [Limitations](LIMITATIONS.md)
+- [Roadmap](ROADMAP.md)
+- [Evidence policy](research/README.md)
+- [Publications](publications/README.md)
+- [Citation](CITATION.cff)
+
+## Publication and access
+Technical Report R01 is planned; no DOI or peer-review status is claimed. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
+
+MARİA is the visual identity of the research programme, not a claim of consciousness or human-equivalent intelligence.
