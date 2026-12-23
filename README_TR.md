@@ -1,3 +1,5 @@
+![KODA AI CORE — MARİA research cover](assets/maria%20imza.png)
+
 # KODA AI CORE — MARİA
 
 **Örüntü Tanımanın Ötesinde — Anlamsal Zekâya Doğru**
