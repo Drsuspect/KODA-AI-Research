@@ -1,3 +1,5 @@
+![KODA AI CORE — MARİA research cover](assets/maria%20imza.png)
+
 # KODA AI CORE — MARİA
 
 **Beyond Pattern Recognition — Towards Semantic Intelligence**
