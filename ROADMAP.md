@@ -2,7 +2,7 @@
 
 | Stage | Deliverable | Status |
 |---|---|---|
-| Documentation | Bilingual research repository | Publication preparation |
+| Documentation | Bilingual research repository | Public documentation available; audit pending |
 | Evidence audit | Source-linked experiment inventory | Preliminary historical summaries available; original artifact audit pending |
 | Semantic data | Graph and counterfactual acceptance tests | Research in progress |
 | Evaluation | Family-isolated and protected-control evaluation | Pending verification |
