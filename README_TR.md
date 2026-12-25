@@ -2,6 +2,8 @@
 
 # KODA AI CORE — MARİA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639931.svg)](https://doi.org/10.5281/zenodo.25639931)
+
 **Örüntü Tanımanın Ötesinde — Anlamsal Zekâya Doğru**
 
 Türkçe odaklı native yapay zekâ, nöro-sembolik muhakeme ve kaynak verimli zekâ araştırmaları.
@@ -17,14 +19,14 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 ## Bilimsel Teknik Rapor R01
 
-Zenodo taslağı: sürüm DOI `10.5281/zenodo.25639931`; tüm sürümler DOI `10.5281/zenodo.25639930`. Yayın ve DOI aktivasyonu henüz bağımsız olarak doğrulanmamıştır. ORCID çalışma kaydı araştırmacının bildirimiyle oluşturulmuştur.
+25 Aralık 2026 tarihinde Zenodo'da v1 olarak yayımlandı (araştırmacının yayın ekranına göre). [Sürüm DOI](https://doi.org/10.5281/zenodo.25639931) · [Tüm sürümler](https://doi.org/10.5281/zenodo.25639930). DOI erişimi bağımsız olarak henüz kontrol edilmedi. ORCID çalışma kaydı araştırmacı tarafından oluşturuldu.
 
 
-**25 Aralık 2026 — Türkçe ön inceleme sürümü**
+**25 Aralık 2026 — Türkçe ve İngilizce ön inceleme sürümleri**
 
-[PDF raporunu görüntüle](publications/KODA_AI_CORE_R01_TR.pdf) · [Yayın bilgileri](publications/README.md)
+[Türkçe PDF (GitHub)](publications/KODA_AI_CORE_R01_TR.pdf) · [İki dilde rapor (Zenodo)](https://zenodo.org/records/25639931) · [Yayın bilgileri](publications/README.md)
 
-22 Aralık 2026 tarihine kadarki tarihsel kanıtları kapsar. Hakem değerlendirmesi ve bağımsız yeniden üretim tamamlanmamıştır. İngilizce sürüm ve DOI beklenmektedir.
+22 Aralık 2026 tarihine kadarki tarihsel kanıtları kapsar. Hakem değerlendirmesi ve bağımsız yeniden üretim tamamlanmamıştır. Zenodo rapor lisansı CC BY 4.0 olup özel kodu veya deponun tamamını kapsamaz.
 
  Özel kaynak kodu, ağırlıklar ve eğitim verileri bu depoda paylaşılmaz.
 
