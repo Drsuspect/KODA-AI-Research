@@ -5,3 +5,8 @@
 - Draft manifesto, conceptual architecture and methodology.
 - Citation metadata, limitations, roadmap and publication policy.
 - No source code, datasets, weights, verified benchmark release or DOI included.
+
+## 2026-12-25 — Publication preparation
+- Clarify the status of historical evidence and documentation-only access.
+- Link preliminary historical evidence summaries; original artifacts remain unaudited.
+- No new benchmark, software, weights, training data or DOI released.
