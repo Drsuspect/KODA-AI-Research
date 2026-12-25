@@ -10,3 +10,6 @@
 - Clarify the status of historical evidence and documentation-only access.
 - Link preliminary historical evidence summaries; original artifacts remain unaudited.
 - No new benchmark, software, weights, training data or DOI released.
+
+- Add research status, candidate contributions, reproducibility protocol, resource evaluation plan and negative-results index.
+- Public documentation access enabled; historical security and original evidence audits remain pending.
