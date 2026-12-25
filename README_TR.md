@@ -17,6 +17,9 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 ## Bilimsel Teknik Rapor R01
 
+Zenodo taslağı: sürüm DOI `10.5281/zenodo.25639931`; tüm sürümler DOI `10.5281/zenodo.25639930`. Yayın ve DOI aktivasyonu henüz bağımsız olarak doğrulanmamıştır. ORCID çalışma kaydı araştırmacının bildirimiyle oluşturulmuştur.
+
+
 **25 Aralık 2026 — Türkçe ön inceleme sürümü**
 
 [PDF raporunu görüntüle](publications/KODA_AI_CORE_R01_TR.pdf) · [Yayın bilgileri](publications/README.md)
