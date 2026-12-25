@@ -24,3 +24,13 @@ R01 teknik raporu henüz yayımlanmamıştır. Özel kaynak kodu, ağırlıklar 
 [Yayınlar](publications/README.md) · [Atıf bilgileri](CITATION.cff)
 
 Bu depo araştırma dokümantasyonu içindir; açık kaynak lisansı verilmemektedir. MARİA araştırmanın görsel kimliğidir; bilinç veya insan düzeyinde zekâ iddiası değildir.
+
+## Güncel araştırma ve değerlendirme
+
+- [Güncel durum](CURRENT_STATUS.md)
+- [Bilimsel hipotezler](SCIENTIFIC_CONTRIBUTIONS.md)
+- [Tekrarlanabilirlik protokolü](REPRODUCIBILITY.md)
+- [Donanım verimliliği ölçüm planı](HARDWARE_EFFICIENCY.md)
+- [Olumsuz sonuçlar](research/NEGATIVE_RESULTS.md)
+
+Bağlantılı teknik belgeler şimdilik İngilizcedir.
