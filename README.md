@@ -46,6 +46,9 @@ The programme remains experimental. Historical results are researcher-reported a
 - [Citation](CITATION.cff)
 
 ## Publication and access
+
+Zenodo draft: version DOI `10.5281/zenodo.25639931`; concept DOI `10.5281/zenodo.25639930`. Publication and DOI activation have not yet been independently confirmed. The author reports that the ORCID work entry has been created.
+
 The preliminary Turkish edition of Technical Report R01 is publicly available on GitHub; the English edition and archival DOI remain pending. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
 
 MARİA is the visual identity of the research programme, not a claim of consciousness or human-equivalent intelligence.
