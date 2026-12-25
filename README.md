@@ -12,6 +12,14 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 
 [ Türkçe ](README_TR.md)
 
+## Latest technical report
+
+**Scientific Technical Report R01 — preliminary Turkish edition (25 December 2026)**
+
+[Read the PDF](publications/KODA_AI_CORE_R01_TR.pdf) · [Publication details](publications/README.md)
+
+Historical evidence through 22 December 2026; not peer-reviewed or independently reproduced. English edition pending.
+
 ## Research questions
 - Can compact learned representations support Turkish intent and operation recognition?
 - Can deterministic symbolic computation and independent verification complement learned routing?
@@ -38,6 +46,6 @@ The programme remains experimental. Historical results are researcher-reported a
 - [Citation](CITATION.cff)
 
 ## Publication and access
-Technical Report R01 is planned; no DOI or peer-review status is claimed. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
+The preliminary Turkish edition of Technical Report R01 is publicly available on GitHub; the English edition and archival DOI remain pending. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
 
 MARİA is the visual identity of the research programme, not a claim of consciousness or human-equivalent intelligence.
