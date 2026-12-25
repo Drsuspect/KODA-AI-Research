@@ -22,3 +22,7 @@
 ## 2026-12-25 — Archival preparation
 - Record reserved Zenodo version and concept DOIs; activation not independently confirmed.
 - ORCID work entry reported by researcher.
+
+## 2026-12-25 — Zenodo publication
+- Record publication of both R01 language editions as v1, based on the author's dashboard.
+- Add DOI badges and archival links; independent DOI resolution remains unchecked.
