@@ -16,3 +16,11 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 [Manifesto](RESEARCH_MANIFESTO.md) · [Mimari](ARCHITECTURE.md) · [Metodoloji](METHODOLOGY.md) · [Sınırlamalar](LIMITATIONS.md) · [Yol haritası](ROADMAP.md)
 
 R01 teknik raporu henüz yayımlanmamıştır. Özel kaynak kodu, ağırlıklar ve eğitim verileri bu depoda paylaşılmaz.
+
+## Araştırma kanıtları ve erişim
+
+[Ön bulgular ve kanıt kayıtları](research/README.md) geçmiş deneylerin araştırmacı tarafından raporlanan özetleridir; bağımsız yeniden üretim veya doğrulanmış benchmark yayını değildir. Başarısız sonuçlar ve sınırlamalar korunur.
+
+[Yayınlar](publications/README.md) · [Atıf bilgileri](CITATION.cff)
+
+Bu depo araştırma dokümantasyonu içindir; açık kaynak lisansı verilmemektedir. MARİA araştırmanın görsel kimliğidir; bilinç veya insan düzeyinde zekâ iddiası değildir.
