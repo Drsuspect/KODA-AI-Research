@@ -2,6 +2,8 @@
 
 # KODA AI CORE — MARİA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639931.svg)](https://doi.org/10.5281/zenodo.25639931)
+
 **Beyond Pattern Recognition — Towards Semantic Intelligence**
 
 Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient intelligence research.
@@ -14,11 +16,11 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 
 ## Latest technical report
 
-**Scientific Technical Report R01 — preliminary Turkish edition (25 December 2026)**
+**Scientific Technical Report R01 — preliminary Turkish and English editions (25 December 2026)**
 
-[Read the PDF](publications/KODA_AI_CORE_R01_TR.pdf) · [Publication details](publications/README.md)
+[Turkish PDF (GitHub)](publications/KODA_AI_CORE_R01_TR.pdf) · [Both editions (Zenodo)](https://zenodo.org/records/25639931) · [Publication details](publications/README.md)
 
-Historical evidence through 22 December 2026; not peer-reviewed or independently reproduced. English edition pending.
+Historical evidence through 22 December 2026; not peer-reviewed or independently reproduced.
 
 ## Research questions
 - Can compact learned representations support Turkish intent and operation recognition?
@@ -47,8 +49,8 @@ The programme remains experimental. Historical results are researcher-reported a
 
 ## Publication and access
 
-Zenodo draft: version DOI `10.5281/zenodo.25639931`; concept DOI `10.5281/zenodo.25639930`. Publication and DOI activation have not yet been independently confirmed. The author reports that the ORCID work entry has been created.
+Published on Zenodo on 25 December 2026 (v1), as shown in the author's publication dashboard. [Version DOI](https://doi.org/10.5281/zenodo.25639931) · [All versions](https://doi.org/10.5281/zenodo.25639930). Independent DOI resolution has not yet been checked. The author reports an ORCID work entry.
 
-The preliminary Turkish edition of Technical Report R01 is publicly available on GitHub; the English edition and archival DOI remain pending. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
+Both report editions are available on Zenodo; the Turkish PDF is also hosted on GitHub. The report license shown on Zenodo is CC BY 4.0; this does not license the repository or private code. This documentation repository does not distribute private source code, model weights or training data. No open-source license is granted at this stage.
 
 MARİA is the visual identity of the research programme, not a claim of consciousness or human-equivalent intelligence.
