@@ -15,7 +15,15 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 [Manifesto](RESEARCH_MANIFESTO.md) · [Mimari](ARCHITECTURE.md) · [Metodoloji](METHODOLOGY.md) · [Sınırlamalar](LIMITATIONS.md) · [Yol haritası](ROADMAP.md)
 
-R01 teknik raporu henüz yayımlanmamıştır. Özel kaynak kodu, ağırlıklar ve eğitim verileri bu depoda paylaşılmaz.
+## Bilimsel Teknik Rapor R01
+
+**25 Aralık 2026 — Türkçe ön inceleme sürümü**
+
+[PDF raporunu görüntüle](publications/KODA_AI_CORE_R01_TR.pdf) · [Yayın bilgileri](publications/README.md)
+
+22 Aralık 2026 tarihine kadarki tarihsel kanıtları kapsar. Hakem değerlendirmesi ve bağımsız yeniden üretim tamamlanmamıştır. İngilizce sürüm ve DOI beklenmektedir.
+
+ Özel kaynak kodu, ağırlıklar ve eğitim verileri bu depoda paylaşılmaz.
 
 ## Araştırma kanıtları ve erişim
 
