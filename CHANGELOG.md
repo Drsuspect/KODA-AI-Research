@@ -18,3 +18,7 @@
 - Publish the preliminary Turkish R01 PDF on GitHub and link it from both language landing pages.
 - Verify original PDF against GitHub blob SHA-1 and byte count.
 - English edition, original evidence audit, independent replication and DOI remain pending.
+
+## 2026-12-25 — Archival preparation
+- Record reserved Zenodo version and concept DOIs; activation not independently confirmed.
+- ORCID work entry reported by researcher.
