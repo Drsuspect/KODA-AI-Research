@@ -13,3 +13,16 @@ keywords:
   - neuro-symbolic AI
   - semantic reasoning
   - resource-efficient AI
+
+preferred-citation:
+  type: report
+  title: "KODA AI CORE — MARİA: Scientific Technical Report R01 — Turkish-Oriented Neuro-Symbolic Intelligence Research"
+  authors:
+    - family-names: Güney Larranaga
+      given-names: Murat
+      orcid: "https://orcid.org/0009-0008-1776-8581"
+  year: 2026
+  doi: "10.5281/zenodo.25639931"
+  url: "https://doi.org/10.5281/zenodo.25639931"
+  institution:
+    name: Zenodo
