@@ -2,8 +2,8 @@
 
 | Stage | Deliverable | Status |
 |---|---|---|
-| Documentation | Bilingual research repository | Draft |
-| Evidence audit | Source-linked experiment inventory | Pending |
+| Documentation | Bilingual research repository | Publication preparation |
+| Evidence audit | Source-linked experiment inventory | Preliminary historical summaries available; original artifact audit pending |
 | Semantic data | Graph and counterfactual acceptance tests | Research in progress |
 | Evaluation | Family-isolated and protected-control evaluation | Pending verification |
 | Technical report | R01 Turkish and English editions | Planned |
