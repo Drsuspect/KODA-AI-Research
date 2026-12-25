@@ -21,10 +21,16 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 ## Research scope
 The programme investigates Turkish tokenization and encoding, learned routing, exact mathematical computation, knowledge retrieval and semantic graph reasoning. These are research directions, not claims of a fully integrated or production-ready general intelligence system.
 
+## Research status and evidence
+
+The programme remains experimental. Historical results are researcher-reported and original artifact verification is pending. See [current status](CURRENT_STATUS.md), [candidate scientific contributions](SCIENTIFIC_CONTRIBUTIONS.md), [historical evidence](research/HISTORICAL_EVIDENCE_R01.md) and [negative results](research/NEGATIVE_RESULTS.md).
+
 ## Documentation
 - [Research manifesto](RESEARCH_MANIFESTO.md)
 - [Architecture](ARCHITECTURE.md)
 - [Methodology](METHODOLOGY.md)
+- [Reproducibility protocol](REPRODUCIBILITY.md)
+- [Resource efficiency evaluation](HARDWARE_EFFICIENCY.md)
 - [Limitations](LIMITATIONS.md)
 - [Roadmap](ROADMAP.md)
 - [Evidence policy](research/README.md)
