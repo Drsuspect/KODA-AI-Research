@@ -21,6 +21,10 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 
 Preliminary researcher-reported results, not peer-reviewed or independently replicated. CORE R02 evidence cutoff: 31 December 2026 (R108). Bilge evaluation comprises 528 main calls and 12 label checks; CORE was not evaluated on the same diagnostic. No weights or private data distributed. Bilge R02 Zenodo v1 published 31 December 2026, as shown in the author's Zenodo version screenshot; ORCID work entry is public, confirmed in the author's ORCID screenshot; independent DOI resolution was not directly tested. CORE R02 Zenodo v1 published 31 December 2026, confirmed by the author's publication screenshot; independent DOI resolution has not been directly verified. The author confirms adding CORE R02 to ORCID; independent verification of the ORCID entry remains pending.
 
+## External validation
+
+[External technical validation records](external-validation/README.md) — separate records for external technical replication and supplementary diagnostic evaluations. Reports are released only after review and publication approval; this section does not establish independent validation of KODA CORE.
+
 ## Previous technical report
 
 **Scientific Technical Report R01 — preliminary Turkish and English editions (25 December 2026)**
