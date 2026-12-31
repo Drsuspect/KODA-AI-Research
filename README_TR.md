@@ -19,10 +19,10 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 ## 31 Aralık 2026 teknik raporları
 
-- **CORE R02 — dilin yapısını öğrenme ve genelleme:** [Türkçe PDF](publications/KODA_AI_CORE_R02_TR.pdf) · [İngilizce PDF](publications/KODA_AI_CORE_R02_EN.pdf).
+- **CORE R02 — dilin yapısını öğrenme ve genelleme:** [Türkçe PDF](publications/KODA_AI_CORE_R02_TR.pdf) · [İngilizce PDF](publications/KODA_AI_CORE_R02_EN.pdf) · [![CORE R02 v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819166.svg)](https://doi.org/10.5281/zenodo.25819166) · [Tüm sürümler](https://doi.org/10.5281/zenodo.25819165).
 - **Bilge ekosistemi R02 — karşılaştırmalı anlamsal güvenilirlik:** [Türkçe PDF](publications/KODA_AI_BILGE_EVALUATION_R02_TR.pdf) · [İngilizce PDF](publications/KODA_AI_BILGE_EVALUATION_R02_EN.pdf) · [![Bilge R02 v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25818711.svg)](https://doi.org/10.5281/zenodo.25818711) · [Tüm sürümler](https://doi.org/10.5281/zenodo.25818710).
 
-Ön teknik raporlar; bağımsız yeniden üretim ve hakem değerlendirmesi tamamlanmamıştır. CORE kesimi R108 (31 Aralık 2026). Bilge değerlendirmesi 528 ana çağrı ve 12 ek kontrol içerir; CORE aynı dış testte ölçülmemiştir. Özel veri veya ağırlık paylaşılmaz. Bilge R02 Zenodo v1 ve tüm sürümler DOI bilgileri 31 Aralık 2026 tarihli araştırmacı ekran görüntüsüyle teyit edildi; ORCID çalışma kaydı herkese açık olarak ekran görüntüsünden teyit edildi; DOI erişimi bağımsız olarak doğrudan test edilmedi. CORE R02 DOI ve ORCID kayıtları beklemektedir.
+Ön teknik raporlar; bağımsız yeniden üretim ve hakem değerlendirmesi tamamlanmamıştır. CORE kesimi R108 (31 Aralık 2026). Bilge değerlendirmesi 528 ana çağrı ve 12 ek kontrol içerir; CORE aynı dış testte ölçülmemiştir. Özel veri veya ağırlık paylaşılmaz. Bilge R02 Zenodo v1 ve tüm sürümler DOI bilgileri 31 Aralık 2026 tarihli araştırmacı ekran görüntüsüyle teyit edildi; ORCID çalışma kaydı herkese açık olarak ekran görüntüsünden teyit edildi; DOI erişimi bağımsız olarak doğrudan test edilmedi. CORE R02 Zenodo v1 yayını 31 Aralık 2026 tarihli araştırmacı ekran görüntüsünden teyit edildi; DOI erişimi bağımsız olarak doğrudan doğrulanmadı. ORCID çalışma kaydı beklemektedir.
 
 ## Bilimsel Teknik Rapor R01
 

@@ -16,10 +16,10 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 
 ## Reports — 31 December 2026
 
-- **Core R02 — structured language learning and semantic generalization:** [English PDF](publications/KODA_AI_CORE_R02_EN.pdf) · [Turkish PDF](publications/KODA_AI_CORE_R02_TR.pdf).
+- **Core R02 — structured language learning and semantic generalization:** [English PDF](publications/KODA_AI_CORE_R02_EN.pdf) · [Turkish PDF](publications/KODA_AI_CORE_R02_TR.pdf) · [![CORE R02 v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819166.svg)](https://doi.org/10.5281/zenodo.25819166) · [All versions](https://doi.org/10.5281/zenodo.25819165).
 - **Bilge ecosystem R02 — comparative semantic reliability evaluation:** [English PDF](publications/KODA_AI_BILGE_EVALUATION_R02_EN.pdf) · [Turkish PDF](publications/KODA_AI_BILGE_EVALUATION_R02_TR.pdf) · [![Bilge R02 v1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25818711.svg)](https://doi.org/10.5281/zenodo.25818711) · [All versions](https://doi.org/10.5281/zenodo.25818710).
 
-Preliminary researcher-reported results, not peer-reviewed or independently replicated. CORE R02 evidence cutoff: 31 December 2026 (R108). Bilge evaluation comprises 528 main calls and 12 label checks; CORE was not evaluated on the same diagnostic. No weights or private data distributed. Bilge R02 Zenodo v1 published 31 December 2026, as shown in the author's Zenodo version screenshot; ORCID work entry is public, confirmed in the author's ORCID screenshot; independent DOI resolution was not directly tested. CORE R02 DOI and ORCID entry remain pending.
+Preliminary researcher-reported results, not peer-reviewed or independently replicated. CORE R02 evidence cutoff: 31 December 2026 (R108). Bilge evaluation comprises 528 main calls and 12 label checks; CORE was not evaluated on the same diagnostic. No weights or private data distributed. Bilge R02 Zenodo v1 published 31 December 2026, as shown in the author's Zenodo version screenshot; ORCID work entry is public, confirmed in the author's ORCID screenshot; independent DOI resolution was not directly tested. CORE R02 Zenodo v1 published 31 December 2026, confirmed by the author's publication screenshot; independent DOI resolution has not been directly verified. ORCID work entry remains pending.
 
 ## Previous technical report
 
