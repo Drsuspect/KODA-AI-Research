@@ -14,7 +14,14 @@ Turkish-oriented native AI, neuro-symbolic reasoning and resource-efficient inte
 
 [ Türkçe ](README_TR.md)
 
-## Latest technical report
+## Reports — 31 December 2026
+
+- **Core R02 — structured language learning and semantic generalization:** [English PDF](publications/KODA_AI_CORE_R02_EN.pdf) · [Turkish PDF](publications/KODA_AI_CORE_R02_TR.pdf).
+- **Bilge ecosystem R02 — comparative semantic reliability evaluation:** [English PDF](publications/KODA_AI_BILGE_EVALUATION_R02_EN.pdf) · [Turkish PDF](publications/KODA_AI_BILGE_EVALUATION_R02_TR.pdf).
+
+Preliminary researcher-reported results, not peer-reviewed or independently replicated. CORE R02 evidence cutoff: 31 December 2026 (R108). Bilge evaluation comprises 528 main calls and 12 label checks; CORE was not evaluated on the same diagnostic. No weights or private data distributed. Zenodo DOI and ORCID entries for these two records are pending.
+
+## Previous technical report
 
 **Scientific Technical Report R01 — preliminary Turkish and English editions (25 December 2026)**
 

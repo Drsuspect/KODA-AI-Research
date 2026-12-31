@@ -17,6 +17,13 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 [Manifesto](RESEARCH_MANIFESTO.md) · [Mimari](ARCHITECTURE.md) · [Metodoloji](METHODOLOGY.md) · [Sınırlamalar](LIMITATIONS.md) · [Yol haritası](ROADMAP.md)
 
+## 31 Aralık 2026 teknik raporları
+
+- **CORE R02 — dilin yapısını öğrenme ve genelleme:** [Türkçe PDF](publications/KODA_AI_CORE_R02_TR.pdf) · [İngilizce PDF](publications/KODA_AI_CORE_R02_EN.pdf).
+- **Bilge ekosistemi R02 — karşılaştırmalı anlamsal güvenilirlik:** [Türkçe PDF](publications/KODA_AI_BILGE_EVALUATION_R02_TR.pdf) · [İngilizce PDF](publications/KODA_AI_BILGE_EVALUATION_R02_EN.pdf).
+
+Ön teknik raporlar; bağımsız yeniden üretim ve hakem değerlendirmesi tamamlanmamıştır. CORE kesimi R108 (31 Aralık 2026). Bilge değerlendirmesi 528 ana çağrı ve 12 ek kontrol içerir; CORE aynı dış testte ölçülmemiştir. Özel veri veya ağırlık paylaşılmaz. Yeni Zenodo DOI ve ORCID kayıtları beklemektedir.
+
 ## Bilimsel Teknik Rapor R01
 
 25 Aralık 2026 tarihinde Zenodo'da v1 olarak yayımlandı (araştırmacının yayın ekranına göre). [Sürüm DOI](https://doi.org/10.5281/zenodo.25639931) · [Tüm sürümler](https://doi.org/10.5281/zenodo.25639930). DOI erişimi bağımsız olarak henüz kontrol edilmedi. ORCID çalışma kaydı araştırmacı tarafından oluşturuldu.
