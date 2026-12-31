@@ -24,6 +24,10 @@ Bu çalışma deneysel Ar-Ge aşamasındadır. Üretim onayı, genel yapay zekâ
 
 Ön teknik raporlar; bağımsız yeniden üretim ve hakem değerlendirmesi tamamlanmamıştır. CORE kesimi R108 (31 Aralık 2026). Bilge değerlendirmesi 528 ana çağrı ve 12 ek kontrol içerir; CORE aynı dış testte ölçülmemiştir. Özel veri veya ağırlık paylaşılmaz. Bilge R02 Zenodo v1 ve tüm sürümler DOI bilgileri 31 Aralık 2026 tarihli araştırmacı ekran görüntüsüyle teyit edildi; ORCID çalışma kaydı herkese açık olarak ekran görüntüsünden teyit edildi; DOI erişimi bağımsız olarak doğrudan test edilmedi. CORE R02 Zenodo v1 yayını 31 Aralık 2026 tarihli araştırmacı ekran görüntüsünden teyit edildi; DOI erişimi bağımsız olarak doğrudan doğrulanmadı. CORE R02 ORCID çalışma kaydının eklendiği araştırmacı tarafından teyit edildi; bağımsız olarak henüz doğrulanmadı.
 
+## Dış teknik doğrulamalar (External Validation)
+
+[Dış teknik doğrulama kayıtları](external-validation/README.md) — dış teknik tekrarlar ve tamamlayıcı tanısal değerlendirmeler ayrı kayıtlar olarak sunulur. Raporlar inceleme ve yayın onayından sonra paylaşılır; bu bölüm KODA CORE'un bağımsız doğrulaması anlamına gelmez.
+
 ## Bilimsel Teknik Rapor R01
 
 25 Aralık 2026 tarihinde Zenodo'da v1 olarak yayımlandı (araştırmacının yayın ekranına göre). [Sürüm DOI](https://doi.org/10.5281/zenodo.25639931) · [Tüm sürümler](https://doi.org/10.5281/zenodo.25639930). DOI erişimi bağımsız olarak henüz kontrol edilmedi. ORCID çalışma kaydı araştırmacı tarafından oluşturuldu.
