@@ -8,12 +8,12 @@ This section documents external technical replication and follow-up evaluations 
 
 ### Record index
 
-No external validation report has been published in this section yet.
+EV-002 has been published as a contributor-approved external technical replication record. EV-001 remains under review.
 
-| Planned record | Scope | Publication status |
+| Record | Scope | Publication status |
 | --- | --- | --- |
 | EV-001 | Kervan 9B — semantic-role evaluation | Pending technical review and publication approval |
-| EV-002 | Bilge 9B ecosystem — semantic reliability evaluation | Pending release of the approved external record |
+| [EV-002](002_BILGE_HUNTAY_AZERTURK/README.md) | Bilge 9B ecosystem — semantic reliability evaluation (Huntay AzerTürk) | Published · [External GitHub report](https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark/tree/main/external/koda-r01) · [Version DOI](https://doi.org/10.5281/zenodo.25842599) (contributor-confirmed; see record for verification status) |
 
 ### Evidence and release policy
 
@@ -32,12 +32,12 @@ Bu bölüm, KODA AI RESEARCH ile ilişkili dış teknik tekrarları ve tamamlay�
 
 ### Kayıt dizini
 
-Bu bölümde henüz yayımlanmış bir dış doğrulama raporu bulunmamaktadır.
+EV-002, katkı sahibinin onayladığı dış teknik tekrar kaydı olarak yayımlandı. EV-001 incelemede kalmaktadır.
 
-| Planlanan kayıt | Kapsam | Yayın durumu |
+| Kayıt | Kapsam | Yayın durumu |
 | --- | --- | --- |
 | EV-001 | Kervan 9B — semantik rol değerlendirmesi | Teknik inceleme ve yayın onayı bekleniyor |
-| EV-002 | Bilge 9B ekosistemi — anlamsal güvenilirlik değerlendirmesi | Onaylı dış kaydın yayımlanması bekleniyor |
+| [EV-002](002_BILGE_HUNTAY_AZERTURK/README.md) | Bilge 9B ekosistemi — anlamsal güvenilirlik değerlendirmesi (Huntay AzerTürk) | Yayımlandı · [Dış GitHub raporu](https://github.com/Huntay-Azer-Turk/bilge-llm-benchmark/tree/main/external/koda-r01) · [Sürüm DOI](https://doi.org/10.5281/zenodo.25842599) (katkı sahibi teyidi; erişim durumu ilgili kayıtta) |
 
 ### Kanıt ve yayın ilkeleri
 
