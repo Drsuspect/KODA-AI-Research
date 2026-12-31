@@ -4,12 +4,12 @@
 
 ## 31 December 2026 — independent preliminary reports
 
-| Report | Turkish | English |
-| --- | --- | --- |
-| CORE R02 — Structured language learning and semantic generalization | [PDF](KODA_AI_CORE_R02_TR.pdf) | [PDF](KODA_AI_CORE_R02_EN.pdf) |
-| Bilge ecosystem R02 — Comparative semantic reliability evaluation | [PDF](KODA_AI_BILGE_EVALUATION_R02_TR.pdf) | [PDF](KODA_AI_BILGE_EVALUATION_R02_EN.pdf) |
+| Report | Turkish | English | Zenodo DOI |
+| --- | --- | --- | --- |
+| CORE R02 — Structured language learning and semantic generalization | [PDF](KODA_AI_CORE_R02_TR.pdf) | [PDF](KODA_AI_CORE_R02_EN.pdf) | Pending |
+| Bilge ecosystem R02 — Comparative semantic reliability evaluation | [PDF](KODA_AI_BILGE_EVALUATION_R02_TR.pdf) | [PDF](KODA_AI_BILGE_EVALUATION_R02_EN.pdf) | [![Bilge R02 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25818710.svg)](https://doi.org/10.5281/zenodo.25818710) |
 
-Author: Murat GÜNEY LARRANAGA, [ORCID](https://orcid.org/0009-0008-1776-8581). CORE evidence cutoff R108; Bilge evaluation 11 configurations, 528 main calls + 12 label checks. Preliminary; no independent replication or peer review. Built with Bilge — https://bilge.gov.tr/license (external evaluation only; no official endorsement). No model weights or private datasets. Zenodo DOI and ORCID records pending. R01 remains unchanged.
+Author: Murat GÜNEY LARRANAGA, [ORCID](https://orcid.org/0009-0008-1776-8581). CORE evidence cutoff R108; Bilge evaluation 11 configurations, 528 main calls + 12 label checks. Preliminary; no independent replication or peer review. Built with Bilge — https://bilge.gov.tr/license (external evaluation only; no official endorsement). No model weights or private datasets. Bilge R02 DOI reported by the author on 31 December 2026; independent resolution and ORCID work entry pending. CORE R02 DOI and ORCID record pending. R01 remains unchanged.
 
 ## Scientific Technical Report R01 — preliminary Turkish and English editions
 
